@@ -59,7 +59,7 @@ export const AuthLayout: React.FC<AuthLayoutProps> = ({ children, title, subtitl
       {/* Footer */}
       <footer className="p-4 text-center">
         <p className="text-xs text-muted-foreground">
-          Bilge - Turkiye'nin Ilk Yerli Yapay Zekasi
+          Bilge - Turkce ve Ingilizce yapay zeka asistani
         </p>
       </footer>
     </div>

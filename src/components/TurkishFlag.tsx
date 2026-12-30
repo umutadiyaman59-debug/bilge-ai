@@ -112,7 +112,7 @@ export const WavingFlagBadge: React.FC<{
           'transition-colors duration-300',
           'whitespace-nowrap select-none'
         )}>
-          Türkiye'nin İlk Yerli Yapay Zekası
+          Türkçe ve İngilizce yapay zekâ asistanı
         </span>
 
         <style>{`
@@ -160,7 +160,7 @@ export const MinimalFlagBadge: React.FC<{ className?: string }> = ({ className }
         'cursor-default select-none'
       )}>
         <TurkishFlag size="sm" />
-        <span>Türkiye'nin İlk Yerli Yapay Zekası</span>
+        <span>Türkçe ve İngilizce yapay zekâ asistanı</span>
       </div>
     </div>
   );

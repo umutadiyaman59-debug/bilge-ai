@@ -76,7 +76,7 @@ interface Translations {
 const translations: Record<Language, Translations> = {
   tr: {
     appName: 'Bilge',
-    appDescription: 'Türkiye\'nin ilk yerli yapay zeka asistanı',
+    appDescription: 'Türkçe ve İngilizce yapay zekâ asistanı',
 
     newChat: 'Yeni Sohbet',
     noChats: 'Henüz sohbet yok',
@@ -139,7 +139,7 @@ const translations: Record<Language, Translations> = {
   },
   en: {
     appName: 'Bilge',
-    appDescription: 'Turkey\'s first native AI assistant',
+    appDescription: 'AI assistant for Turkish and English',
 
     newChat: 'New Chat',
     noChats: 'No chats yet',

@@ -1,7 +1,7 @@
 {
   "name": "Bilge - Türkiye'nin Yapay Zeka Asistanı",
   "short_name": "Bilge",
-  "description": "Türkiye'nin ilk yerli yapay zeka asistanı. Sorularınızı yanıtlamak ve günlük işlerinizde size yardımcı olmak için tasarlandı.",
+  "description": "Türkçe ve İngilizce yapay zekâ asistanı. Sorularınızı yanıtlamak ve günlük işlerinizde size yardımcı olmak için tasarlandı.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

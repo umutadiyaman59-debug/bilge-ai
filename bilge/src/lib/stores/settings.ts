@@ -119,7 +119,7 @@ if (browser) {
 export const translations = {
 	tr: {
 		appName: 'Bilge',
-		tagline: "Türkiye'nin İlk Yerli Yapay Zekası",
+		tagline: "Türkçe ve İngilizce yapay zekâ asistanı",
 		newChat: 'Yeni Sohbet',
 		settings: 'Ayarlar',
 		clearChat: 'Sohbeti Temizle',
@@ -155,7 +155,7 @@ export const translations = {
 		copy: 'Kopyala',
 		copied: 'Kopyalandı!',
 		welcomeTitle: "Bilge'ye Hoş Geldiniz",
-		welcomeSubtitle: "Türkiye'nin ilk yerli yapay zeka asistanı ile tanışın",
+		welcomeSubtitle: "Türkçe ve İngilizce yapay zekâ asistanı ile tanışın",
 		welcomeDescription: 'Sorularınızı sorun, fikirlerinizi paylaşın veya yardım isteyin. Bilge her konuda size yardımcı olmak için burada.',
 		getStarted: 'Başlayın',
 		examplePrompts: 'Örnek Sorular',
@@ -168,7 +168,7 @@ export const translations = {
 	},
 	en: {
 		appName: 'Bilge',
-		tagline: "Turkey's First Native AI",
+		tagline: "Chat in Turkish and English",
 		newChat: 'New Chat',
 		settings: 'Settings',
 		clearChat: 'Clear Chat',
@@ -204,7 +204,7 @@ export const translations = {
 		copy: 'Copy',
 		copied: 'Copied!',
 		welcomeTitle: 'Welcome to Bilge',
-		welcomeSubtitle: "Meet Turkey's first native AI assistant",
+		welcomeSubtitle: "Meet AI assistant for Turkish and English",
 		welcomeDescription: 'Ask questions, share your ideas, or request help. Bilge is here to assist you with anything.',
 		getStarted: 'Get Started',
 		examplePrompts: 'Example Questions',

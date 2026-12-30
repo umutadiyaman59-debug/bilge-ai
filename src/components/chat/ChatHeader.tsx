@@ -59,7 +59,7 @@ export const ChatHeader: React.FC<ChatHeaderProps> = ({
               <BilgeLogo size="sm" />
               <div>
                 <p className="font-medium">Bilge</p>
-                <p className="text-xs text-muted-foreground">Türkiye'nin ilk yerli yapay zekası</p>
+                <p className="text-xs text-muted-foreground">Türkçe ve İngilizce yapay zekâ asistanı</p>
               </div>
             </DropdownMenuItem>
           </DropdownMenuContent>

@@ -92,7 +92,7 @@ export async function exportToPdf(
 	doc.setFontSize(9);
 	doc.setTextColor(150);
 	doc.text(
-		"Bilge - Türkiye'nin İlk Yerli Yapay Zekası",
+		"Bilge - Türkçe ve İngilizce yapay zekâ asistanı",
 		pageWidth / 2,
 		pageHeight - 10,
 		{ align: 'center' }
@@ -123,7 +123,7 @@ export function exportToText(messages: Message[], title: string = 'Bilge Sohbet 
 	}
 
 	text += '─'.repeat(50) + '\n';
-	text += "Bilge - Türkiye'nin İlk Yerli Yapay Zekası\n";
+	text += "Bilge - Türkçe ve İngilizce yapay zekâ asistanı\n";
 
 	return text;
 }

@@ -21,7 +21,7 @@ const getApiConfig = () => {
   return {
     apiKey: '',
     model: 'claude-sonnet-4-20250514',
-    systemPrompt: `Sen Bilge'sin - Türkiye'nin ilk yerli yapay zeka asistanı.
+    systemPrompt: `Sen Bilge'sin - Türkçe ve İngilizce yapay zekâ asistanı.
 Kullanıcılara Türkçe olarak yardımcı oluyorsun. Samimi, yardımsever ve profesyonel bir üslupla yanıt ver.
 Yanıtlarını açık ve anlaşılır tut. Gerektiğinde örnekler ve açıklamalar ekle.
 Markdown formatını kullanabilirsin: **kalın**, *italik*, \`kod\`, listeler, vs.`
@@ -137,7 +137,7 @@ async function simulateResponse(
   const lastMessage = messages[messages.length - 1]?.content.toLowerCase() || '';
 
   const responses: { [key: string]: string } = {
-    merhaba: `Merhaba! Ben **Bilge**, Türkiye'nin ilk yerli yapay zeka asistanıyım. Size bugün nasıl yardımcı olabilirim?
+    merhaba: `Merhaba! Ben **Bilge**, Türkçe ve İngilizce konuşabilen bir yapay zekâ asistanıyım. Size bugün nasıl yardımcı olabilirim?
 
 Bana şunları sorabilirsiniz:
 - 📝 Metin yazımı ve düzenleme
@@ -256,7 +256,7 @@ export async function exportToPDF(
   // Footer
   doc.setFontSize(8);
   doc.setTextColor(128);
-  doc.text('Bilge - Turkiye\'nin ilk yerli yapay zeka asistani', margin, 290);
+  doc.text('Bilge - Turkce ve Ingilizce yapay zeka asistani', margin, 290);
 
   doc.save(`bilge-sohbet-${new Date().toISOString().split('T')[0]}.pdf`);
 }

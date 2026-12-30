@@ -61,7 +61,7 @@ const Landing: React.FC = () => {
 
           {/* Subtitle */}
           <p className="text-lg md:text-xl text-muted-foreground mb-8">
-            Turkiye'nin Ilk Yerli Yapay Zeka Asistani
+            Turkce ve Ingilizce yapay zeka asistani
           </p>
 
           {/* CTA Buttons */}

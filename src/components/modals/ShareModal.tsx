@@ -59,7 +59,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({
     });
 
     lines.push('---');
-    lines.push('🇹🇷 Bilge - Türkiye\'nin İlk Yerli Yapay Zekası');
+    lines.push('🇹🇷 Bilge - Türkçe ve İngilizce yapay zekâ asistanı');
     lines.push('🔗 https://bilge.ai');
 
     return lines.join('\n');
@@ -119,7 +119,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({
   // Share to Twitter
   const handleTwitterShare = () => {
     const text = encodeURIComponent(
-      `🤖 Bilge ile harika bir sohbet yaptım!\n\n"${conversation.title}"\n\n🇹🇷 Türkiye'nin ilk yerli yapay zekası\n🔗 https://bilge.ai`
+      `🤖 Bilge ile harika bir sohbet yaptım!\n\n"${conversation.title}"\n\n🇹🇷 Türkçe ve İngilizce yapay zekâ asistanı\n🔗 https://bilge.ai`
     );
     window.open(`https://twitter.com/intent/tweet?text=${text}`, '_blank');
   };

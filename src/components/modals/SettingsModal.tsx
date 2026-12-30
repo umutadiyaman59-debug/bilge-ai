@@ -563,7 +563,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                     <TurkishFlag size="xs" />
                   </div>
                   <p className="text-xs text-muted-foreground">
-                    Turkiye'nin ilk yerli yapay zeka asistani
+                    Turkce ve Ingilizce yapay zeka asistani
                   </p>
                 </div>
               </div>

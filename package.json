@@ -2,7 +2,7 @@
   "name": "bilge-ai",
   "private": true,
   "version": "1.0.0",
-  "description": "Bilge - Türkiye'nin İlk Yerli Yapay Zeka Asistanı",
+  "description": "Bilge - Türkçe ve İngilizce yapay zekâ asistanı",
   "author": "Bilge AI",
   "type": "module",
   "scripts": {
